@@ -1,93 +1,70 @@
 <div align="center">
-<img src="./output.webp" width="300" style="border-radius: 50%; border: 4px solid #4A89DC;" />
 
-  # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Hi, I'm Miit Daga!
+<img src="./cat.gif" width="420" alt="A cat typing at a desk at night, startled by a rocket passing the window, then typing again" />
 
-  <p><em>Engineering efficiency and scaling ideas into reality</em></p>
+# Hi, I'm Miit Daga 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6A5ACD&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Machine+Learning+Enthusiast;Tech+Voyager;Cloud+Computing+Explorer" alt="Typing SVG" />
+**Backend engineer · ML researcher**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=520&lines=Backend+systems+that+stay+fast+under+load;10+Scopus-indexed+papers+and+a+published+patent;A+portfolio+you+can+fly+through" alt="Backend systems that stay fast under load · 10 Scopus-indexed papers and a published patent · A portfolio you can fly through" />
+
+<a href="https://miitdaga.dev"><img alt="Website" src="https://img.shields.io/badge/miitdaga.dev-0b1020?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" /></a> <a href="https://www.linkedin.com/in/miit-daga/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:miitcodes27@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://miitdaga.dev/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2dd4bf?style=for-the-badge&logo=readdotcv&logoColor=0b1020" /></a> <a href="https://orcid.org/0009-0005-4629-458X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+
 </div>
 
+## 🛰️ Now
+
+- 💼 **Software Development Engineer**, full-time and remote, shipping full-stack features from spec to production
+- ⚙️ Happiest in the backend: **FastAPI, Node.js, PostgreSQL, Redis, AWS**
+- 🧠 On the side, machine learning research: model reliability, medical imaging, privacy
+- 🎓 B.Tech in Information Technology, **VIT Vellore**, CGPA 9.22
+- 📍 Kolkata, India · English, हिन्दी, ગુજરાતી, বাংলা
+
 <div align="center">
-  <h2>🔗 Connect with Me</h2>
 
-  <a href="https://www.linkedin.com/in/miit-daga/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/Connect%20on-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" />
-  </a>
+| 📄 **10** | 💡 **1** | 🏆 **2** | 🎓 **9.22** |
+|:---:|:---:|:---:|:---:|
+| Scopus-indexed papers | Published patent | Hackathon wins | CGPA |
 
-  <a href="mailto:miitcodes27@gmail.com" target="_blank">
-    <img alt="Gmail" src="https://img.shields.io/badge/Send%20an-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://miitdaga.dev" target="_blank">
-    <img alt="Website" src="https://img.shields.io/badge/Visit-Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-
-  <a href="https://drive.google.com/file/d/1s1R9I9_M97iFpcxYwwsb490K2puJW4r1/view" target="_blank">
-    <img alt="Resume" src="https://img.shields.io/badge/View-Resume-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white" />
-  </a>
 </div>
 
+## 🔬 Research
+
+- **VeriX-Anon: A multi-layered framework for mathematically verifiable outsourced target-driven data anonymization**\
+  *Array (Elsevier)* · [doi:10.1016/j.array.2026.101169](https://doi.org/10.1016/j.array.2026.101169)
+- **Adaptive Quantum Kernel Selection via Leakage-Free Stacking for Clinical Diagnostics on NISQ Hardware**\
+  *Scientific Reports (Nature Portfolio)* · [doi:10.1038/s41598-026-56928-1](https://doi.org/10.1038/s41598-026-56928-1)
+- **AquaSelect: Learning when to abstain via score fusion for reliable underwater species classification**\
+  *Array (Elsevier)* · [doi:10.1016/j.array.2026.100890](https://doi.org/10.1016/j.array.2026.100890)
+- **Patent:** co-inventor, *AI Powered Smart Disease Detection* (Indian patent, published)
+
+Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
+
+## 📦 Projects
+
+| Project | What it does | |
+|---|---|---|
+| [**quick-seed**](https://github.com/miit-daga/quick-seed) | Database-agnostic seeding tool for realistic development data | [![npm](https://img.shields.io/npm/v/@miit-daga/quick-seed?style=flat-square&color=2dd4bf)](https://www.npmjs.com/package/@miit-daga/quick-seed) |
+| [**flowsquire**](https://github.com/miit-daga/flowsquire) | Organizes local files with simple WHEN → DO workflows, no cloud | [![npm](https://img.shields.io/npm/v/flowsquire?style=flat-square&color=2dd4bf)](https://www.npmjs.com/package/flowsquire) |
+| [**env-guard**](https://github.com/miit-daga/env-guard) | Validates and type-checks Node.js environment variables with a schema | [![npm](https://img.shields.io/npm/v/@miit-daga/env-guard?style=flat-square&color=2dd4bf)](https://www.npmjs.com/package/@miit-daga/env-guard) |
+| [**DriftGuard-ETC**](https://github.com/miit-daga/DriftGuard-ETC) | Network traffic classification that retrains itself when the traffic drifts | |
+| [**DisMan**](https://github.com/miit-daga/DisMan) | High-volume emergency call system: prioritizes by severity, dispatches the nearest team | |
+
+## 🚀 The portfolio
+
 <div align="center">
-  <h2>🧑‍💻 About Me</h2>
+<a href="https://miitdaga.dev"><img src="./site.gif" width="100%" alt="Scrolling through miitdaga.dev" /></a>
 </div>
 
-<table align="center">
-  <tr>
-    <td>
-      <ul>
-        <li>🎓 B.Tech in Information Technology graduate from VIT Vellore</li>
-        <li>🚀 Building scalable web applications with a focus on <b>Full Stack Development</b> (Node.js/Express/FastAPI, React/Next.js, Prisma)</li>
-        <li>🧠 Exploring <b>Machine Learning</b> and <b>Deep Learning</b> concepts and applications</li>
-        <li>☁️ Proactively learning cloud technologies (AWS, GCP)</li>
-        <li>🗣️ Languages: English, हिन्दी, ગુજરાતી, বাংলা</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+[**miitdaga.dev**](https://miitdaga.dev) is a journey through space, built with Next.js, three.js and a lot of late nights. Some things to try there:
+
+- 🎮 **[The Crew Arcade](https://miitdaga.dev/arcade):** Asteroid Run (with a tour of the solar system), Stack the Station (a climb to the Moon) and Gravity Assist, with daily challenges and server-checked leaderboards
+- 🎧 **Mission Control:** ask anything about my work and it answers from the site
+- 💻 **[Terminal mode](https://miitdaga.dev/terminal.html):** the whole portfolio as a shell
+- 📡 **Live space data:** the real ISS, today's asteroids, and NASA's Deep Space Network, right now
+
+## 🧰 Tech stack
 
 <div align="center">
-  <h2>💻 Tech Stack</h2>
-
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white" />
-  <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciKit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white" />
-
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/VIM-019733?style=for-the-badge&logo=vim&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,nodejs,express,fastapi,react,nextjs,postgres,mongodb,mysql,redis,firebase,aws,gcp,nginx,git,postman,vercel,threejs&perline=11&theme=dark" alt="TypeScript, JavaScript, Python, Java, C++, Node.js, Express, FastAPI, React, Next.js, PostgreSQL, MongoDB, MySQL, Redis, Firebase, AWS, GCP, Nginx, Git, Postman, Vercel, three.js" />
 </div>
