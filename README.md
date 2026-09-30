@@ -32,10 +32,10 @@
 
 - **VeriX-Anon: A multi-layered framework for mathematically verifiable outsourced target-driven data anonymization**\
   *Array (Elsevier)* · [doi:10.1016/j.array.2026.101169](https://doi.org/10.1016/j.array.2026.101169)
-- **Adaptive Quantum Kernel Selection via Leakage-Free Stacking for Clinical Diagnostics on NISQ Hardware**\
-  *Scientific Reports (Nature Portfolio)* · [doi:10.1038/s41598-026-56928-1](https://doi.org/10.1038/s41598-026-56928-1)
 - **HemoCline: Threshold gap dynamics in cumulative-link ordinal models for imbalanced blood cell maturation**\
   *Machine Learning with Applications (Elsevier)* · [doi:10.1016/j.mlwa.2026.101031](https://doi.org/10.1016/j.mlwa.2026.101031)
+- **Adaptive Quantum Kernel Selection via Leakage-Free Stacking for Clinical Diagnostics on NISQ Hardware**\
+  *Scientific Reports (Nature Portfolio)* · [doi:10.1038/s41598-026-56928-1](https://doi.org/10.1038/s41598-026-56928-1)
 - **Patent:** co-inventor, *AI Powered Smart Disease Detection* (Indian patent, published)
 
 Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
