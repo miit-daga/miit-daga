@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=520&lines=Backend+systems+that+stay+fast+under+load;11+Scopus-indexed+papers+and+a+published+patent;A+portfolio+you+can+fly+through" alt="Backend systems that stay fast under load · 10 Scopus-indexed papers and a published patent · A portfolio you can fly through" />
 
-<a href="https://miitdaga.dev"><img alt="Website" src="https://img.shields.io/badge/miitdaga.dev-0b1020?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" /></a> <a href="https://www.linkedin.com/in/miit-daga/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:miitcodes27@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://miitdaga.dev/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2dd4bf?style=for-the-badge&logo=readdotcv&logoColor=0b1020" /></a> <a href="https://orcid.org/0009-0005-4629-458X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+<a href="https://miitdaga.in"><img alt="Website" src="https://img.shields.io/badge/miitdaga.in-0b1020?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" /></a> <a href="https://www.linkedin.com/in/miit-daga/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:miitcodes27@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://miitdaga.in/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2dd4bf?style=for-the-badge&logo=readdotcv&logoColor=0b1020" /></a> <a href="https://orcid.org/0009-0005-4629-458X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
 
 </div>
 
@@ -53,14 +53,14 @@ Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
 ## 🚀 The portfolio
 
 <div align="center">
-<a href="https://miitdaga.dev"><img src="./site.gif" width="100%" alt="Scrolling through miitdaga.dev" /></a>
+<a href="https://miitdaga.in"><img src="./site.gif" width="100%" alt="Scrolling through miitdaga.in" /></a>
 </div>
 
-[**miitdaga.dev**](https://miitdaga.dev) is a journey through space, built with Next.js, three.js and a lot of late nights. Some things to try there:
+[**miitdaga.in**](https://miitdaga.in) is a journey through space, built with Next.js, three.js and a lot of late nights. Some things to try there:
 
-- 🎮 **[The Crew Arcade](https://miitdaga.dev/arcade):** Asteroid Run (with a tour of the solar system), Stack the Station (a climb to the Moon) and Gravity Assist, with daily challenges and server-checked leaderboards
+- 🎮 **[The Crew Arcade](https://miitdaga.in/arcade):** Asteroid Run (with a tour of the solar system), Stack the Station (a climb to the Moon) and Gravity Assist, with daily challenges and server-checked leaderboards
 - 🎧 **Mission Control:** ask anything about my work and it answers from the site
-- 💻 **[Terminal mode](https://miitdaga.dev/terminal.html):** the whole portfolio as a shell
+- 💻 **[Terminal mode](https://miitdaga.in/terminal.html):** the whole portfolio as a shell
 - 📡 **Live space data:** the real ISS, today's asteroids, and NASA's Deep Space Network, right now
 
 ## 🧰 Tech stack
