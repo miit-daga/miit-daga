@@ -6,29 +6,29 @@
 
 **Backend engineer · ML researcher**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=520&lines=Backend+systems+that+stay+fast+under+load;11+Scopus-indexed+papers+and+a+published+patent;A+portfolio+you+can+fly+through" alt="Backend systems that stay fast under load · 10 Scopus-indexed papers and a published patent · A portfolio you can fly through" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=520&lines=Backend+systems+that+stay+fast+under+load;11+Scopus-indexed+papers+and+a+published+patent;A+portfolio+you+can+fly+through" alt="Backend systems that stay fast under load · 11 Scopus-indexed papers and a published patent · A portfolio you can fly through" />
 
 <a href="https://miitdaga.in"><img alt="Website" src="https://img.shields.io/badge/miitdaga.in-0b1020?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" /></a> <a href="https://www.linkedin.com/in/miit-daga/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:miitcodes27@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://miitdaga.in/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2dd4bf?style=for-the-badge&logo=readdotcv&logoColor=0b1020" /></a> <a href="https://orcid.org/0009-0005-4629-458X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
 
 </div>
 
-## 🛰️ Now
+## Now
 
-- 💼 **Software Development Engineer**, full-time and remote, shipping full-stack features from spec to production
-- ⚙️ Happiest in the backend: **FastAPI, Node.js, PostgreSQL, Redis, AWS**
-- 🧠 On the side, machine learning research: model reliability, medical imaging, privacy
-- 🎓 B.Tech in Information Technology, **VIT Vellore**, CGPA 9.22
-- 📍 Kolkata, India · English, हिन्दी, ગુજરાતી, বাংলা
+- **Software Development Engineer**, full-time and remote, shipping full-stack features from spec to production
+- Happiest in the backend: **FastAPI, Node.js, PostgreSQL, Redis, AWS**
+- On the side, machine learning research: model reliability, medical imaging, privacy
+- B.Tech in Information Technology, **VIT Vellore**, CGPA 9.22
+- Kolkata, India · English, हिन्दी, ગુજરાતી, বাংলা
 
 <div align="center">
 
-| 📄 **11** | 💡 **1** | 🏆 **2** | 🎓 **9.22** |
+| **11** | **1** | **2** | **9.22** |
 |:---:|:---:|:---:|:---:|
 | Scopus-indexed papers | Published patent | Hackathon wins | CGPA |
 
 </div>
 
-## 🔬 Research
+## Research
 
 - **VeriX-Anon: A multi-layered framework for mathematically verifiable outsourced target-driven data anonymization**\
   *Array (Elsevier)* · [doi:10.1016/j.array.2026.101169](https://doi.org/10.1016/j.array.2026.101169)
@@ -40,7 +40,7 @@
 
 Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
 
-## 🌍 Open source
+## Open source
 
 **Contributions merged into other projects**
 
@@ -54,7 +54,7 @@ Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
 | [**flowsquire**](https://github.com/miit-daga/flowsquire) | Organizes local files with simple WHEN → DO workflows, no cloud | [![npm](https://img.shields.io/npm/v/flowsquire?style=flat-square&color=2dd4bf)](https://www.npmjs.com/package/flowsquire) |
 | [**env-guard**](https://github.com/miit-daga/env-guard) | Validates and type-checks Node.js environment variables with a schema | [![npm](https://img.shields.io/npm/v/@miit-daga/env-guard?style=flat-square&color=2dd4bf)](https://www.npmjs.com/package/@miit-daga/env-guard) |
 
-## 🚀 The portfolio
+## The portfolio
 
 <div align="center">
 <a href="https://miitdaga.in"><img src="./site.gif" width="100%" alt="Scrolling through miitdaga.in" /></a>
@@ -62,12 +62,12 @@ Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
 
 [**miitdaga.in**](https://miitdaga.in) is a journey through space, built with Next.js, three.js and a lot of late nights. Some things to try there:
 
-- 🎮 **[The Crew Arcade](https://miitdaga.in/arcade):** Asteroid Run (with a tour of the solar system), Stack the Station (a climb to the Moon) and Gravity Assist, with daily challenges and server-checked leaderboards
-- 🎧 **Mission Control:** ask anything about my work and it answers from the site
-- 💻 **[Terminal mode](https://miitdaga.in/terminal.html):** the whole portfolio as a shell
-- 📡 **Live space data:** the real ISS, today's asteroids, and NASA's Deep Space Network, right now
+- **[The Crew Arcade](https://miitdaga.in/arcade):** Asteroid Run (with a tour of the solar system), Stack the Station (a climb to the Moon) and Gravity Assist, with daily challenges and server-checked leaderboards
+- **Mission Control:** ask anything about my work and it answers from the site
+- **[Terminal mode](https://miitdaga.in/terminal.html):** the whole portfolio as a shell
+- **Live space data:** the real ISS, today's asteroids, and NASA's Deep Space Network, right now
 
-## 🧰 Tech stack
+## Tech stack
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,nodejs,express,fastapi,react,nextjs,postgres,mongodb,mysql,redis,firebase,aws,gcp,nginx,git,postman,vercel,threejs&perline=11&theme=dark" alt="TypeScript, JavaScript, Python, Java, C++, Node.js, Express, FastAPI, React, Next.js, PostgreSQL, MongoDB, MySQL, Redis, Firebase, AWS, GCP, Nginx, Git, Postman, Vercel, three.js" />
