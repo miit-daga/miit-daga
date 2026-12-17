@@ -40,15 +40,26 @@
 
 Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
 
-## 📦 Projects
+## 🌍 Open source
 
-| Project | What it does | |
+**Contributions merged into other projects**
+
+- **[haystack](https://github.com/deepset-ai/haystack)** (deepset's AI framework): tool results in Japanese, Hindi and other scripts stay readable when one agent calls another · [#14279](https://github.com/deepset-ai/haystack/pull/14279)
+
+**My npm packages**
+
+| Package | What it does | |
 |---|---|---|
 | [**quick-seed**](https://github.com/miit-daga/quick-seed) | Database-agnostic seeding tool for realistic development data | [![npm](https://img.shields.io/npm/v/@miit-daga/quick-seed?style=flat-square&color=2dd4bf)](https://www.npmjs.com/package/@miit-daga/quick-seed) |
 | [**flowsquire**](https://github.com/miit-daga/flowsquire) | Organizes local files with simple WHEN → DO workflows, no cloud | [![npm](https://img.shields.io/npm/v/flowsquire?style=flat-square&color=2dd4bf)](https://www.npmjs.com/package/flowsquire) |
 | [**env-guard**](https://github.com/miit-daga/env-guard) | Validates and type-checks Node.js environment variables with a schema | [![npm](https://img.shields.io/npm/v/@miit-daga/env-guard?style=flat-square&color=2dd4bf)](https://www.npmjs.com/package/@miit-daga/env-guard) |
-| [**DriftGuard-ETC**](https://github.com/miit-daga/DriftGuard-ETC) | Network traffic classification that retrains itself when the traffic drifts | |
-| [**DisMan**](https://github.com/miit-daga/DisMan) | High-volume emergency call system: prioritizes by severity, dispatches the nearest team | |
+
+## 📦 Projects
+
+| Project | What it does |
+|---|---|
+| [**DriftGuard-ETC**](https://github.com/miit-daga/DriftGuard-ETC) | Network traffic classification that retrains itself when the traffic drifts |
+| [**DisMan**](https://github.com/miit-daga/DisMan) | High-volume emergency call system: prioritizes by severity, dispatches the nearest team |
 
 ## 🚀 The portfolio
 
