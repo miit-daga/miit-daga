@@ -44,7 +44,7 @@ Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
 
 **Contributions merged into other projects**
 
-- **[haystack](https://github.com/deepset-ai/haystack)** (deepset's AI framework): tool results in Japanese, Hindi and other scripts stay readable when one agent calls another · [#14279](https://github.com/deepset-ai/haystack/pull/14279)
+- **[haystack](https://github.com/deepset-ai/haystack)** (deepset's AI framework): text in Japanese, Hindi and other scripts stays readable when one agent calls another, and when a person reviews an agent's tool call before it runs · [#14279](https://github.com/deepset-ai/haystack/pull/14279), [#14311](https://github.com/deepset-ai/haystack/pull/14311)
 
 **My npm packages**
 
