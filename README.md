@@ -6,7 +6,7 @@
 
 **Backend engineer · ML researcher**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=520&lines=Backend+systems+that+stay+fast+under+load;11+Scopus-indexed+papers+and+a+published+patent;A+portfolio+you+can+fly+through" alt="Backend systems that stay fast under load · 11 Scopus-indexed papers and a published patent · A portfolio you can fly through" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=520&lines=Backend+systems+that+stay+fast+under+load;12+Scopus-indexed+papers+and+a+published+patent;A+portfolio+you+can+fly+through" alt="Backend systems that stay fast under load · 12 Scopus-indexed papers and a published patent · A portfolio you can fly through" />
 
 <a href="https://miitdaga.in"><img alt="Website" src="https://img.shields.io/badge/miitdaga.in-0b1020?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" /></a> <a href="https://www.linkedin.com/in/miit-daga/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:miitcodes27@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://miitdaga.in/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2dd4bf?style=for-the-badge&logo=readdotcv&logoColor=0b1020" /></a> <a href="https://orcid.org/0009-0005-4629-458X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
 
@@ -14,7 +14,7 @@
 
 ## Now
 
-- **Software Development Engineer**, full-time and remote, shipping full-stack features from spec to production
+- **Software Development Engineer**, full-time and remote, shipping full-stack features across internal products and client projects, from spec to production
 - Happiest in the backend: **FastAPI, Node.js, PostgreSQL, Redis, AWS**
 - On the side, machine learning research: model reliability, medical imaging, privacy
 - B.Tech in Information Technology, **VIT Vellore**, CGPA 9.22
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-| **11** | **1** | **2** | **9.22** |
+| **12** | **1** | **2** | **9.22** |
 |:---:|:---:|:---:|:---:|
 | Scopus-indexed papers | Published patent | Hackathon wins | CGPA |
 
@@ -30,12 +30,12 @@
 
 ## Research
 
+- **Reusability of Public Run-to-Failure Datasets for Reliability Prognostics: A Three-Leg Audit of Target Determination, Event Provenance, and Clock-Like Channels**\
+  *Results in Engineering (Elsevier)* · [doi:10.1016/j.rineng.2026.114829](https://doi.org/10.1016/j.rineng.2026.114829)
 - **VeriX-Anon: A multi-layered framework for mathematically verifiable outsourced target-driven data anonymization**\
   *Array (Elsevier)* · [doi:10.1016/j.array.2026.101169](https://doi.org/10.1016/j.array.2026.101169)
 - **HemoCline: Threshold gap dynamics in cumulative-link ordinal models for imbalanced blood cell maturation**\
   *Machine Learning with Applications (Elsevier)* · [doi:10.1016/j.mlwa.2026.101031](https://doi.org/10.1016/j.mlwa.2026.101031)
-- **Adaptive Quantum Kernel Selection via Leakage-Free Stacking for Clinical Diagnostics on NISQ Hardware**\
-  *Scientific Reports (Nature Portfolio)* · [doi:10.1038/s41598-026-56928-1](https://doi.org/10.1038/s41598-026-56928-1)
 - **Patent:** co-inventor, *AI Powered Smart Disease Detection* (Indian patent, published)
 
 Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
