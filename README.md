@@ -46,6 +46,10 @@ Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
 
 - **[haystack](https://github.com/deepset-ai/haystack)** (deepset's AI framework): text in Japanese, Hindi and other scripts stays readable when one agent calls another, and when a person reviews an agent's tool call before it runs · [#14279](https://github.com/deepset-ai/haystack/pull/14279), [#14311](https://github.com/deepset-ai/haystack/pull/14311)
 
+**Proposed features that shipped**
+
+- **[niquests](https://github.com/jawah/niquests)** (HTTP client for Python): identified and proposed `qop=auth-int` support for Digest authentication ([#498](https://github.com/jawah/niquests/pull/498), [#502](https://github.com/jawah/niquests/issues/502)), later added by the maintainer in release [3.21.6](https://github.com/jawah/niquests/releases/tag/v3.21.6)
+
 **My npm packages**
 
 | Package | What it does | |
