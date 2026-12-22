@@ -38,7 +38,7 @@
   *Machine Learning with Applications (Elsevier)* · [doi:10.1016/j.mlwa.2026.101031](https://doi.org/10.1016/j.mlwa.2026.101031)
 - **Patent:** co-inventor, *AI Powered Smart Disease Detection* (Indian patent, published)
 
-Every paper is on [ORCID](https://orcid.org/0009-0005-4629-458X).
+These are just a few of my papers. The full list is on [ORCID](https://orcid.org/0009-0005-4629-458X).
 
 ## Open source
 
