@@ -14,7 +14,7 @@
 
 ## Now
 
-- **Software Development Engineer, Team Lead**, full-time and remote: leading a team on two client projects and shipping full-stack features across internal products and client projects, from spec to production
+- **Software Development Engineer, Team Lead**, full-time and remote: leading a team on two client projects and shipping full-stack features from spec to production
 - Happiest in the backend: **FastAPI, Node.js, PostgreSQL, Redis, AWS**
 - On the side, machine learning research: model reliability, medical imaging, privacy
 - B.Tech in Information Technology, **VIT Vellore**, CGPA 9.22
