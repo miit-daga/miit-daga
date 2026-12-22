@@ -6,7 +6,7 @@
 
 **Backend engineer · ML researcher**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=520&lines=Backend+systems+that+stay+fast+under+load;12+Scopus-indexed+papers+and+a+published+patent;A+portfolio+you+can+fly+through" alt="Backend systems that stay fast under load · 12 Scopus-indexed papers and a published patent · A portfolio you can fly through" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2DD4BF&center=true&vCenter=true&width=520&lines=Backend+systems+that+stay+fast+under+load;13+Scopus-indexed+papers+and+a+published+patent;A+portfolio+you+can+fly+through" alt="Backend systems that stay fast under load · 13 Scopus-indexed papers and a published patent · A portfolio you can fly through" />
 
 <a href="https://miitdaga.in"><img alt="Website" src="https://img.shields.io/badge/miitdaga.in-0b1020?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" /></a> <a href="https://www.linkedin.com/in/miit-daga/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:miitcodes27@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://miitdaga.in/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2dd4bf?style=for-the-badge&logo=readdotcv&logoColor=0b1020" /></a> <a href="https://orcid.org/0009-0005-4629-458X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
 
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-| **12** | **1** | **2** | **9.22** |
+| **13** | **1** | **2** | **9.22** |
 |:---:|:---:|:---:|:---:|
 | Scopus-indexed papers | Published patent | Hackathon wins | CGPA |
 
