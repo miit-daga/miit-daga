@@ -44,6 +44,7 @@ These are just a few of my papers. The full list is on [ORCID](https://orcid.org
 
 **Contributions merged into other projects**
 
+- **[typescript-eslint](https://github.com/typescript-eslint/typescript-eslint)** (the standard linter for TypeScript): its `no-unnecessary-condition` rule now also catches fallbacks that do nothing, like `value ?? undefined` when the value can only be a string or `undefined` · [#13419](https://github.com/typescript-eslint/typescript-eslint/pull/13419)
 - **[SciPy](https://github.com/scipy/scipy)** (scientific computing for Python): fixed a crash in `ndimage` grey morphology when the footprint is all zeros · [#27357](https://github.com/scipy/scipy/pull/27357)
 - **[NestJS](https://github.com/nestjs/nest)** (Node.js framework for server-side apps): setting log levels now turns logging back on after `logger: false`, so errors are no longer hidden · [#19014](https://github.com/nestjs/nest/pull/19014)
 - **[haystack](https://github.com/deepset-ai/haystack)** (deepset's AI framework): text in Japanese, Hindi and other scripts stays readable when one agent calls another, and when a person reviews an agent's tool call before it runs · [#14279](https://github.com/deepset-ai/haystack/pull/14279), [#14311](https://github.com/deepset-ai/haystack/pull/14311)
