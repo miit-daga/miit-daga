@@ -44,6 +44,7 @@ These are just a few of my papers. The full list is on [ORCID](https://orcid.org
 
 **Contributions merged into other projects**
 
+- **[Django REST framework](https://github.com/encode/django-rest-framework)** (the standard toolkit for web APIs in Django): going back from the last page of a list with cursor pagination no longer skips items · [#10179](https://github.com/encode/django-rest-framework/pull/10179)
 - **[mingo](https://github.com/kofrasa/mingo)** (MongoDB queries for plain JavaScript objects): `$max` now skips missing values, and the standard deviation operators return `null` when there aren't enough numbers, as MongoDB does · [#669](https://github.com/kofrasa/mingo/pull/669)
 - **[NestJS](https://github.com/nestjs/nest)** (Node.js framework for server-side apps): setting log levels now turns logging back on after `logger: false`, so errors are no longer hidden, and `forceConsole` now works together with a list of log levels · [#19014](https://github.com/nestjs/nest/pull/19014), [#19103](https://github.com/nestjs/nest/pull/19103)
 - **[Mongoose](https://github.com/Automattic/mongoose)** (the MongoDB library for Node.js): setting a number and then calling `$inc()` on it before saving now stores the right total, where the value you had set used to be lost · [#16973](https://github.com/Automattic/mongoose/pull/16973), coming in 9.14
